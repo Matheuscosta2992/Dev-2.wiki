@@ -53,3 +53,7 @@ Administração do Sistema:
 
 Gerenciar informações sobre motoristas de ônibus: A administração do sistema cuida das informações sobre os motoristas, incluindo registros, verificações e atualizações.
 Monitorar a qualidade do serviço e avaliações dos motoristas: A administração monitora as avaliações dos motoristas e toma medidas em casos de má conduta ou desempenho insatisfatório.
+
+### Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1:
+
+![image](https://github.com/Matheuscosta2992/Dev-2/assets/110911027/b747098a-2d62-4d57-add2-a71a3d2515fd)

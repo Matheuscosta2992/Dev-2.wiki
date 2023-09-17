@@ -58,10 +58,13 @@ Monitorar a qualidade do serviço e avaliações dos motoristas: A administraç�
 
 ![image](https://github.com/Matheuscosta2992/Dev-2/assets/110911027/b747098a-2d62-4d57-add2-a71a3d2515fd)
 
+## TG 2.0 - MODELOS DE DOMÍNIO: 
+![MODELAGEM DE DOMINIO](https://github.com/Matheuscosta2992/Dev-2/assets/110911027/c920a8a2-1c64-4eac-a894-a1a8e7dd94ab)
 
-## TG 2.0 - MODELOS DE DOMÍNIO: image
 
-## TG 2.0 - PROTOTIPAÇÃO: image
+## TG 2.0 - PROTOTIPAÇÃO: 
+![prototipo](https://github.com/Matheuscosta2992/Dev-2/assets/110911027/d86384ab-d012-4b93-b87b-bb8ac478fc95)
+
 
 TG 3.0 - REQUISITOS FUNCIONAIS E SUAS PRIORIDADES:
 

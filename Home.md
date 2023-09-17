@@ -59,22 +59,43 @@ Monitorar a qualidade do serviço e avaliações dos motoristas: A administraç�
 ![image](https://github.com/Matheuscosta2992/Dev-2/assets/110911027/b747098a-2d62-4d57-add2-a71a3d2515fd)
 
 
+## TG 2.0 - MODELOS DE DOMÍNIO: image
+
+## TG 2.0 - PROTOTIPAÇÃO: image
+
 TG 3.0 - REQUISITOS FUNCIONAIS E SUAS PRIORIDADES:
+
 3.1 - Armazenamento de Dados: O sistema requer informações dos motoristas (dados do ônibus e do motorista) e dos clientes que desejam utilizar o serviço. Essas informações são fundamentais para que o sistema possa executar suas funcionalidades. Prioridade: Importante
+
+
 3.2 - Cadastro de Clientes: Este módulo permite o registro de dados dos clientes da empresa. Isso simplifica o processo de aluguel de veículos e pagamentos.** Prioridade: Essencial
+
 3.3 - Cadastro de Veículos: Neste módulo, são registrados os dados dos ônibus e dos motoristas da empresa. Isso facilita o processo de aluguel de ônibus, pagamentos e proporciona uma melhor visão do estado dos veículos.** Prioridade: Essencial
+
 3.4 - Aluguel de Ônibus: Esta funcionalidade permite o aluguel de um ônibus e do motorista para transportar o passageiro solicitado pelo cliente. A data e a hora da locação são registradas para controle.** Prioridade: Essencial
+
 3.5 - Avaliações pelos Clientes: O sistema permite que tanto motoristas quanto clientes avaliem o serviço prestado, incluindo o passageiro, o motorista e o estado do ônibus (se está ou não em boas condições). Essas avaliações são essenciais para melhorar a qualidade do serviço. Prioridade: Importante
+
 3.6 - Devolução de Ônibus: Após o uso, o sistema atualiza as informações do ônibus e registra a quantia paga pela locação, bem como a data e a hora da devolução. Prioridade: Importante
+
 3.7 - Acompanhamento de Passageiro: Os clientes têm a possibilidade de acompanhar em tempo real o trajeto do passageiro transportado pelo aplicativo. Prioridade: Importante
+
 4.0 - REQUISITOS NÃO FUNCIONAIS E SUAS PRIORIDADES:
+
 4.1 - Usabilidade: O sistema foi desenvolvido com foco na facilidade de uso, com uma interface amigável, texto de fácil leitura e uma navegação intuitiva por meio de abas para organizar as seções. Prioridade: Importante
+
 4.2 - Confiabilidade: Os dados são armazenados com segurança, associados ao nome de usuário e senha do cliente. Recuperação de dados em caso de falhas é garantida. Prioridade: Essencial
+
 4.3 - Desempenho: O sistema foi otimizado para desempenho eficiente, embora a velocidade de pesquisa de informações seja influenciada pela capacidade do computador ou dispositivo móvel, uma vez que os dados são armazenados fora do sistema. Prioridade: Desejável
+
 4.4 - Segurança: Acesso ao sistema é restrito por meio de autenticação de usuário e senha, garantindo a segurança dos dados e da privacidade do cliente. Prioridade: Importante
+
 **## REGRAS DE NEGÓCIOS: **
 
 #Regra Definição da regra de negócio
+
 1 As entregas variam de acordo com a classificação dos Clientes/Motoristas.
+
 2 A prioridade é atender os clientes com uma avaliação mais alta, conforme estabelecido em regra específica. Por exemplo, os clientes da Classe A recebem prioridade, com acesso aos melhores ônibus e motoristas disponíveis. Em seguida, os clientes da Classe B são atendidos, com alguma redução na velocidade de entrega e na qualidade do ônibus.
+
 3 Os clientes classificados como C são aqueles que levantaram suspeitas em operações de transporte anteriores. Eles entram em uma lista de espera, sem programação para embarque, até que a situação seja regularizada.

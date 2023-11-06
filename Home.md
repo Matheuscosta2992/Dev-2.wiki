@@ -102,3 +102,9 @@ TG 3.0 - REQUISITOS FUNCIONAIS E SUAS PRIORIDADES:
 2 A prioridade é atender os clientes com uma avaliação mais alta, conforme estabelecido em regra específica. Por exemplo, os clientes da Classe A recebem prioridade, com acesso aos melhores ônibus e motoristas disponíveis. Em seguida, os clientes da Classe B são atendidos, com alguma redução na velocidade de entrega e na qualidade do ônibus.
 
 3 Os clientes classificados como C são aqueles que levantaram suspeitas em operações de transporte anteriores. Eles entram em uma lista de espera, sem programação para embarque, até que a situação seja regularizada.
+
+TG 4.0 - Modelos de interação com aplicação de padrões GRASP:
+
+4.1 
+
+4.3 Os padrões GRASP de responsabilidade foram aplicados na definição de cada classe do sistema, com suas respectivas funções e responsabilidades. O motivo pela qual usamos é por conta de estarmos utilizando uma implementação orientado a objeto, ou seja, a modelagem tem que refletir essa implementação.

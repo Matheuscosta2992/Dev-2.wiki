@@ -110,33 +110,27 @@ TG 4.0 - Modelos de interação com aplicação de padrões GRASP:
 ![segunda parte](https://github.com/Matheuscosta2992/Dev-2/assets/110911027/7151faa1-8ea8-495c-8c2a-bd626014c16a)
 
 
-4.3  Tela:
-
-Responsabilidades: Pode ser uma interface gráfica do usuário (GUI) ou uma interface de linha de comando. Deve lidar com a interação do usuário, exibição de informações e coleta de entrada.
+4.3Tela -Responsabilidades: Pode ser uma interface gráfica do usuário (GUI) ou uma interface de linha de comando. Deve lidar com a interação do usuário, exibição de informações e coleta de entrada.
 Atributos: Deve ser desenhada para facilitar a interação intuitiva e eficiente do usuário com o sistema.
-Programa:
 
-Responsabilidades: Coordena a execução das operações, controla o fluxo de execução e a interação entre diferentes partes do sistema.
+Programa - Responsabilidades: Coordena a execução das operações, controla o fluxo de execução e a interação entre diferentes partes do sistema.
 Atributos: Deve ser modular e organizado, facilitando a manutenção e a expansão do sistema.
-Plataforma:
 
-Responsabilidades: Fornece um ambiente ou estrutura para executar o software, incluindo hardware, sistema operacional e recursos de software.
+
+Plataforma-Responsabilidades: Fornece um ambiente ou estrutura para executar o software, incluindo hardware, sistema operacional e recursos de software.
 Atributos: Deve ser estável, compatível e oferecer recursos necessários para a execução eficiente do sistema.
-Chamado:
 
-Responsabilidades: Pode representar uma solicitação de serviço, uma função a ser executada ou uma instância de comunicação entre diferentes partes do sistema.
+Chamado - Responsabilidades: Pode representar uma solicitação de serviço, uma função a ser executada ou uma instância de comunicação entre diferentes partes do sistema.
 Atributos: Deve conter informações relevantes para o contexto do chamado e facilitar a comunicação entre os objetos envolvidos.
-Serviço:
 
-Responsabilidades: Fornece funcionalidades ou operações específicas que podem ser solicitadas ou utilizadas por outros componentes do sistema.
+
+Serviço- Responsabilidades: Fornece funcionalidades ou operações específicas que podem ser solicitadas ou utilizadas por outros componentes do sistema.
 Atributos: Deve ser robusto, ter uma interface clara e fornecer o serviço esperado de forma confiável.
-Disponibilidade:
 
-Responsabilidades: Garantir que os recursos e serviços do sistema estejam prontamente acessíveis e operacionais quando necessários.
+Disponibilidade: - Responsabilidades: Garantir que os recursos e serviços do sistema estejam prontamente acessíveis e operacionais quando necessários.
 Atributos: Deve ser monitorada e gerenciada para minimizar tempos de inatividade e maximizar a acessibilidade do sistema.
-Finalizado:
 
-Responsabilidades: Indica um estado ou condição em que uma tarefa, processo ou objeto alcançou seu término ou conclusão.
+Finalizado- Responsabilidades: Indica um estado ou condição em que uma tarefa, processo ou objeto alcançou seu término ou conclusão.
 Atributos: Deve comunicar claramente o estado final e, se necessário, realizar ações adicionais após a conclusão.
 
 TG 5.0 - Modularização - Diagrama de componentes:

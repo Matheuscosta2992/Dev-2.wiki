@@ -111,3 +111,11 @@ TG 4.0 - Modelos de interação com aplicação de padrões GRASP:
 
 
 4.3 Os padrões GRASP de responsabilidade foram aplicados na definição de cada classe do sistema, com suas respectivas funções e responsabilidades. O motivo pela qual usamos é por conta de estarmos utilizando uma implementação orientado a objeto, ou seja, a modelagem tem que refletir essa implementação.
+
+TG 5.0 - Modularização - Diagrama de componentes:
+
+5.1 
+![DIAGARAMA 5](https://github.com/Matheuscosta2992/Dev-2/assets/110911027/4a551389-93c8-4842-b32d-fb62bda7ee15)
+
+
+5.2 O motivo de cada componente estar conectado a outro é que alguns desses componentes podem ter dependência de outros para sua execução. Um exemplo disso seria que pode ter um componente de "Gerenciamento de ESTOQUE" que depende de um componente de "GERENCIAMENTO DE ALUGUEL" para guardar os dados dos veículos disponíveis para aluguel(Dependência de implementação). Outro motivo seria que um componente pode estar interligado a outro porque precisa da interface fornecida por esse componente. Um exemplo disso seria que pode ter um componente de "Reservas" que depende de um componente de "PAGAMENTO" para calcular o valor do aluguel baseado no tempo e outras questões(Dependência de interface). Também tem um outro motivo que seria os componentes podem estar interligados para permitir a comunicação e a troca de dados entre eles. Um exemplo seria que pode ter um componente de "Notificações" que se interliga a um componente de "Clientes" para levar os dados sobre confirmações de reserva ou atualizações de status (Comunicação e troca de informações). Por último, os componentes podem estar interligados para retratar o fluxo de controle entre eles. Um exemplo disso seria que pode ter um componente de "Gerenciamento de Pedidos" que se interliga a um componente de "ESTOQUE" para começar a preparação e a programação da entrega do Onibus alugado(Fluxo de controle).

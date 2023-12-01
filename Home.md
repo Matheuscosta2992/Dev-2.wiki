@@ -106,7 +106,7 @@ TG 3.0 - REQUISITOS FUNCIONAIS E SUAS PRIORIDADES:
 TG 4.0 - Modelos de interação com aplicação de padrões GRASP:
 
 4.1 
-![1 parte](https://github.com/Matheuscosta2992/Dev-2/assets/110911027/a2dc0f44-3893-44a7-9eff-129cd6f43404)
+![tg4 controller](https://github.com/Matheuscosta2992/Dev-2/assets/110911027/b75ddadb-794a-4fab-a021-179f68cc4ab2)
 ![segunda parte](https://github.com/Matheuscosta2992/Dev-2/assets/110911027/7151faa1-8ea8-495c-8c2a-bd626014c16a)
 
 

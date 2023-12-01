@@ -117,7 +117,7 @@ Programa - Responsabilidades: Coordena a execução das operações, controla o 
 Atributos: Deve ser modular e organizado, facilitando a manutenção e a expansão do sistema.
 
 
-Plataforma-Responsabilidades: Fornece um ambiente ou estrutura para executar o software, incluindo hardware, sistema operacional e recursos de software.
+Controller -Responsabilidades: Fornece um ambiente ou estrutura para executar o software, incluindo hardware, sistema operacional e recursos de software.
 Atributos: Deve ser estável, compatível e oferecer recursos necessários para a execução eficiente do sistema.
 
 Chamado - Responsabilidades: Pode representar uma solicitação de serviço, uma função a ser executada ou uma instância de comunicação entre diferentes partes do sistema.
